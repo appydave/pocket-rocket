@@ -8,3 +8,4 @@ Native Swift menu-bar/panel app that controls the DJI Pocket 4 (pan/tilt/zoom, l
 - **Tests:** `tests/run.sh` (app logic vs a fake rocketctl/Studio, no hardware), `tests/devices-run.sh` (DeviceWatch). The app test creates a temporary menu-bar item.
 - **Check on the device:** `~/Library/Logs/PocketRocket.log`. Never run the real `rocketctl` against the camera while the live app is running.
 - **Rules:** NO `rocketctl` call on the main thread (it hangs minutes on a just-woken camera); use `runAsync` (5 s timeout). Never quit Elgato Studio; don't change the Prompter. All colours live in `Theme`.
+- **This repo is PUBLIC** (github.com/appydave/pocket-rocket). No private notes, screenshots of other windows, keys or ids in tracked files. `docs/planning/` stays local (gitignored). Never push the local `pre-public` branch or old branches: they hold the private history.
