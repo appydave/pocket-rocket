@@ -1,0 +1,78 @@
+{
+  "rules" : [
+    {
+      "id" : "osmo",
+      "label" : "Osmo Pocket",
+      "product" : 35,
+      "vendor" : 11427
+    },
+    {
+      "id" : "t7",
+      "label" : "Samsung T7",
+      "name" : "PSSD T7"
+    },
+    {
+      "id" : "sdxl",
+      "label" : "Stream Deck XL",
+      "name" : "Stream Deck XL"
+    },
+    {
+      "id" : "pedal",
+      "label" : "Stream Deck Pedal",
+      "name" : "Stream Deck Pedal"
+    },
+    {
+      "id" : "quadcast",
+      "label" : "QuadCast",
+      "name" : "QuadCast"
+    },
+    {
+      "id" : "prompter",
+      "label" : "Elgato Prompter",
+      "name" : "Elgato Prompter"
+    },
+    {
+      "bus" : "01",
+      "id" : "dock-link",
+      "label" : "Dock link",
+      "socket" : "mb-tb1"
+    },
+    {
+      "bus" : "00",
+      "id" : "hub-b-link",
+      "label" : "Hub B link",
+      "socket" : "mb-tb2"
+    },
+    {
+      "bus" : "03",
+      "id" : "hub-a-link",
+      "label" : "Hub A link",
+      "socket" : "mb-tb3"
+    },
+    {
+      "display" : "LS27A800U",
+      "id" : "mon1",
+      "label" : "Monitor 1",
+      "socket" : "ha-hdmi"
+    },
+    {
+      "display" : "LS27D80xU",
+      "id" : "mon2",
+      "label" : "Monitor 2",
+      "socket" : "hb-hdmi"
+    },
+    {
+      "display" : "SAMSUNG",
+      "id" : "mon3",
+      "label" : "Monitor 3",
+      "socket" : "mb-hdmi"
+    }
+  ],
+  "sockets" : {
+    "00:23" : "hb-a2",
+    "01:131" : "db-a10",
+    "01:1322" : "db-a5a",
+    "01:1323" : "db-a5b",
+    "02:21" : "mf-c2"
+  }
+}

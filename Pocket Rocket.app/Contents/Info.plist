@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Pocket Rocket</string>
+	<key>CFBundleExecutable</key>
+	<string>PocketRocket</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.appydave.pocket-rocket</string>
+	<key>CFBundleName</key>
+	<string>Pocket Rocket</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Shows the Pocket's live picture so you can frame the shot.</string>
+</dict>
+</plist>

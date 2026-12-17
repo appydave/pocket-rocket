@@ -1,0 +1,10 @@
+.venv/
+probe.py
+rocketctl
+# private notes, kept locally
+docs/planning/
+.appynet/
+# built app (build.sh makes it); only Info.plist is source
+Pocket Rocket.app/Contents/MacOS/
+Pocket Rocket.app/Contents/Resources/
+Pocket Rocket.app/Contents/_CodeSignature/
