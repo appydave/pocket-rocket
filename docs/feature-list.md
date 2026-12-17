@@ -134,4 +134,4 @@ All of C moves to Stagehand (David, 16 Dec 2026: Pocket Rocket stays the Pocket 
 
 ## Counts
 
-stays: 25 lines (A 18, E 7) · moves: 38 lines (B 11, C 18, D 7, plus C19 split) · new-feature lines: 8 (F) · retire: 3 (R).
+stays: 25 lines (A 18, E 7) · moves: 36 lines (B 11, C 18, D 7) · split: 1 (C19) · new-feature lines: 8 (F) · retire: 3 (R).
